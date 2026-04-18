@@ -1,4 +1,4 @@
-# 🛒 Laravel E-Commerce REST API
+# Laravel E-Commerce REST API
 
 A **production-ready, scalable e-commerce backend** built with **Laravel 11** and **Sanctum**.
 Implements a clean **Service + Repository** architecture, **Role-Based Access Control** (Admin / Vendor / Customer), and a fully documented **RESTful JSON API**.
