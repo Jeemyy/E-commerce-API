@@ -1,4 +1,4 @@
-# Lovable Ecommerce – Laravel 11 REST API
+# Ecommerce – REST API
 
 Production-ready e-commerce backend built with Laravel 11, Sanctum authentication, role-based access control, and a clean Service + Repository architecture.
 
